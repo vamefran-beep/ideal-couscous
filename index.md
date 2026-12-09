@@ -1,7 +1,6 @@
 ---
 title: F. Adrián Valero - Abogado, Rechtsanwalt, Legal Services-!
 ---
-<!DOCTYPE html>
 <html lang="es" data-lang="es">
 <head>
 <meta charset="UTF-8">
